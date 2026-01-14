@@ -21,7 +21,7 @@ Display job listings from [Ajira AI](https://ajiraai.africa) on your WordPress w
 
 ### Download
 
-**[Download Latest Release (ajira-ai-wordpress-plugin.zip)](./ajira-ai-wordpress-plugin.zip)**
+**[Download Latest Release (ajira-ai-wordpress-plugin.zip)](https://github.com/kefamgaya/Ajira-AI-Wordpress-Plugin/raw/main/ajira-ai-wordpress-plugin.zip)**
 
 ### From ZIP file
 
