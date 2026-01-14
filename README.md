@@ -10,18 +10,18 @@ Display job listings from [Ajira AI](https://ajiraai.africa) on your WordPress w
 
 ## Features
 
-- 🎨 **Visual Style Editor** - Customize colors, fonts, and layout without code
-- 📱 **Responsive Design** - Looks great on desktop, tablet, and mobile
-- ⚡ **Easy Setup** - Just enter your Company UID and go
-- 🔄 **Auto-sync** - Jobs update automatically from Ajira AI
-- 🎯 **Shortcode Support** - Place job listings anywhere on your site
-- 🖼️ **Company Branding** - Display your logo on job cards
+- **Visual Style Editor** - Customize colors, fonts, and layout without code
+- **Responsive Design** - Looks great on desktop, tablet, and mobile
+- **Easy Setup** - Just enter your Company UID and go
+- **Auto-sync** - Jobs update automatically from Ajira AI
+- **Shortcode Support** - Place job listings anywhere on your site
+- **Company Branding** - Display your logo on job cards
 
 ## Installation
 
 ### Download
 
-📦 **[Download Latest Release (ajira-ai-wordpress-plugin.zip)](./ajira-ai-wordpress-plugin.zip)**
+**[Download Latest Release (ajira-ai-wordpress-plugin.zip)](./ajira-ai-wordpress-plugin.zip)**
 
 ### From ZIP file
 
@@ -170,8 +170,8 @@ A: Ensure you have active, approved job postings on Ajira AI
 
 ## Support
 
-- 📧 Email: support@ajiraai.africa
-- 🌐 Website: [ajiraai.africa](https://ajiraai.africa)
+- Email: support@ajiraai.africa
+- Website: [ajiraai.africa](https://ajiraai.africa)
 
 ## License
 
@@ -179,4 +179,4 @@ GPL v2 or later - see [LICENSE](LICENSE) for details.
 
 ---
 
-Made with ❤️ by [Ajira AI](https://ajiraai.africa)
+Made by [Ajira AI](https://ajiraai.africa)
